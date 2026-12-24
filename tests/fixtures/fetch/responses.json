@@ -1,0 +1,17 @@
+{
+ "seed": "template",
+ "captured": "2026-12-22",
+ "notes": "One small DAT, made by hand.",
+ "responses": [
+  {
+   "url": "https://example.org/dats.zip",
+   "status": 200,
+   "headers": {
+    "Last-Modified": "Mon, 21 Dec 2026 06:22:53 GMT",
+    "ETag": "\"810e10f-6631ee33f2940\"",
+    "Content-Type": "application/zip"
+   },
+   "body": "files/dats.zip"
+  }
+ ]
+}

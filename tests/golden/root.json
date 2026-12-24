@@ -1,0 +1,21 @@
+{
+ "source": "",
+ "dats": [
+  {
+   "file": "Acme - Console.dat",
+   "kind": "file",
+   "header": {
+    "name": "Acme - Console",
+    "description": "Acme - Console",
+    "date": "2026-01-01",
+    "homepage": "https://example.org"
+   },
+   "name": "Acme - Console",
+   "seed": "template",
+   "expected": {
+    "path": "Acme/Console",
+    "target": "Acme/Console/Acme - Console.dat"
+   }
+  }
+ ]
+}
