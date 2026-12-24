@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   deploy:
-
+    if: github.repository != 'laromicas/datoso_seed_template'  # `datoso-dev new-seed` removes this line
     runs-on: ubuntu-latest
 
     steps:

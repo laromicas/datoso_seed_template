@@ -8,7 +8,8 @@ datoso-dev new-seed <name>      # copies it to datoso_seed_<name> and writes the
 ```
 
 Without the workspace: *Use this template* on GitHub, then put your name in the place of `template` and `Template` in
-all files and in the name of the folder `src/datoso_seed_template`, and remove this part and `[tool.datoso-dev]`.
+all files and in the name of the folder `src/datoso_seed_template`, and remove this part, `[tool.datoso-dev]`,
+and the `if:` line of `.github/workflows/python-publish.yml` (with it, your seed is never published).
 
 Then follow [Writing a new seed](https://github.com/laromicas/datoso_dev/blob/master/docs/seeds/writing-a-seed.md).
 
